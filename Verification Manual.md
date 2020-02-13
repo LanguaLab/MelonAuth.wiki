@@ -1,4 +1,3 @@
-# Verification Manual
 This manual will helps you to finish the account verification. Prompts messages you will see may vary from server to server, but the ideas and the verification process will be the same.
 
 ## 1. What will happen when I login the server?

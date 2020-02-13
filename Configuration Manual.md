@@ -1,4 +1,3 @@
-# Configuration Manual
 Functions can be configured in `plugins/MelonAuth/config.yml`. This file will be generated at the first startup.
 The language file can be found in `plugins/MelonAuth/LOCALE.yml`. English and Chinese language files will be generated at first setup. You can modify them as you need. If you can translate them to your language, feel free to [pull request](https://github.com/LanguaLab/MelonAuth/pulls), share your translation to more people.
 
